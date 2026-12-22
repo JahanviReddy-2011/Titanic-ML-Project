@@ -1,5 +1,4 @@
 # Titanic Machine Learning Project
-# Titanic Machine Learning Project
 
 ## Project Overview
 
